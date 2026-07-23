@@ -26,7 +26,10 @@ tasks.register<Test>("launch") {
     systemProperty("env","staging")
 }
 
+tasks.named("launch") {
+    dependsOn("affterLaunch")
 
+}
 
 
 tasks.register("affterLaunch"){
