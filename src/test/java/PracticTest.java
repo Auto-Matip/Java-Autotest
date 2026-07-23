@@ -1,11 +1,12 @@
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.params.ParameterizedTest;
-import org.junit.jupiter.params.provider.Arguments;
-import org.junit.jupiter.params.provider.MethodSource;
-import org.junit.jupiter.params.provider.ValueSource;
 
+import org.junit.jupiter.params.provider.MethodSource;
+
+
+import java.util.List;
 import java.util.Random;
-import java.util.stream.Stream;
+
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -50,20 +51,10 @@ public class PracticTest {
 
     @ParameterizedTest
     @MethodSource("generateRandomArray")
-    void testWithMethodSource(int score) {
+    void getGrade(int score) {
         System.out.println(score);
-        if (score >= 0 && score <= 20) {
-            System.out.println("E");
-        } else if (score >= 21 && score <= 40) {
-            System.out.println("D");
-        } else if (score >= 41 && score <= 60) {
-            System.out.println("C");
-        } else if (score >= 61 && score <= 80) {
-            System.out.println("B");
-        } else if (score >= 81 && score <= 100) {
-            System.out.println("A");
-        }
-    }
+        System.out.println(Practic.getGrade(score));
+            }
 
 
 
